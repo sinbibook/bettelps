@@ -1,7 +1,7 @@
 {
   "metadata": {
-    "version": "1.3.0",
-    "generatedAt": "2026-12-21T07:56:55.262551399Z",
+    "version": "1.4.0",
+    "generatedAt": "2026-12-21T08:00:13.741300045Z",
     "templateType": "trip_d2",
     "propertyId": "e39d0a29-5743-42d9-8031-d75a75082d2b",
     "homepageId": "01a215f4-5c5c-7157-b60f-fd1096e2e6d3"
@@ -1009,7 +1009,32 @@
             {
               "hero": {
                 "title": "Bethel Pension",
-                "images": [ ],
+                "images": [
+                  {
+                    "id": "01a2979d-7a31-7f5a-b4e4-b99e12d97907",
+                    "url": "https://jlnjajtcnyqupfaqjerz.supabase.co/storage/v1/object/public/app-images/homepage/01a215f4-5c5c-7157-b60f-fd1096e2e6d3/main_hero/1797840009198-ce42558uat.jpg",
+                    "sortOrder": 0,
+                    "description": "",
+                    "isSelected": true,
+                    "blockId": null
+                  },
+                  {
+                    "id": "01a2979d-7a1d-7355-a6a5-ee97f11f4dda",
+                    "url": "https://jlnjajtcnyqupfaqjerz.supabase.co/storage/v1/object/public/app-images/homepage/01a215f4-5c5c-7157-b60f-fd1096e2e6d3/main_hero/1797840009182-my731q1w1m.jpg",
+                    "sortOrder": 1,
+                    "description": "",
+                    "isSelected": true,
+                    "blockId": null
+                  },
+                  {
+                    "id": "01a2979d-7979-7a8c-821b-27bf96ed5f64",
+                    "url": "https://jlnjajtcnyqupfaqjerz.supabase.co/storage/v1/object/public/app-images/homepage/01a215f4-5c5c-7157-b60f-fd1096e2e6d3/main_hero/1797840009171-akzasznrlf.jpg",
+                    "sortOrder": 2,
+                    "description": "",
+                    "isSelected": true,
+                    "blockId": null
+                  }
+                ],
                 "description": "아담하고 사랑스러운 로멘틱 무드의 객실안에 넓고 푸르른 바다가 눈앞에 펼쳐지고,\n마치 동화속에 있는듯한 느낌에 빠져드는 곳.\n아름다운 서해바다 앞에 자리한 강화 벧엘펜션에 오신것을 환영합니다.\n\n서울 근교의 위치한 벧엘펜션은 펜션 가까이에 다양한 편의시설이 있으며\n바다를 따라 난 산책로가 있어 여유로이 자연경관을 감상하실수 있습니다.\n\n일상에서 벗어나 훌쩍 떠나오시기에 좋은 저희 벧엘펜션에서 여유롭고 편안한\n휴식의 시간을 가지시길 바랍니다."
               },
               "about": [
@@ -1017,9 +1042,9 @@
                   "title": "Ocean View",
                   "images": [
                     {
-                      "id": "01a215f4-7e64-7394-bdd4-db67057b8352",
-                      "url": "https://jlnjajtcnyqupfaqjerz.supabase.co/storage/v1/object/public/app-images/homepage/01a215f4-5c5c-7157-b60f-fd1096e2e6d3/main_about/1795664668325-vye5f4aohs.webp",
-                      "sortOrder": 0,
+                      "id": "01a2979d-79ff-7948-9138-60b9c69bd897",
+                      "url": "https://jlnjajtcnyqupfaqjerz.supabase.co/storage/v1/object/public/app-images/homepage/01a215f4-5c5c-7157-b60f-fd1096e2e6d3/main_about/1797840009197-ctuwb7dcqo.jpg",
+                      "sortOrder": 2,
                       "description": "",
                       "isSelected": true,
                       "blockId": "8a2906f5-15cd-4491-9eb4-f5346908acfe"
@@ -1032,9 +1057,9 @@
                   "title": "Beautiful Sunset",
                   "images": [
                     {
-                      "id": "01a215f4-7e68-7f9d-b664-b3d0eea4424f",
-                      "url": "https://jlnjajtcnyqupfaqjerz.supabase.co/storage/v1/object/public/app-images/homepage/01a215f4-5c5c-7157-b60f-fd1096e2e6d3/main_about/1795664668564-nrpsfu37d2.jpg",
-                      "sortOrder": 1,
+                      "id": "01a2979d-79fa-78b3-9870-2b6971c5817f",
+                      "url": "https://jlnjajtcnyqupfaqjerz.supabase.co/storage/v1/object/public/app-images/homepage/01a215f4-5c5c-7157-b60f-fd1096e2e6d3/main_about/1797840009169-hc8y9ix2ez.jpg",
+                      "sortOrder": 3,
                       "description": "",
                       "isSelected": true,
                       "blockId": "46019237-9f12-4433-ba0c-5865cad23fa1"
@@ -1044,49 +1069,19 @@
                   "description": "바다를황금빛의 아름답고 찬란한 낙조"
                 },
                 {
-                  "title": "Romantic Ocean View Pension",
+                  "title": "Private BBQ",
                   "images": [
                     {
-                      "id": "01a215f4-7e7b-749b-9674-bc8ac3f57e3f",
-                      "url": "https://jlnjajtcnyqupfaqjerz.supabase.co/storage/v1/object/public/app-images/homepage/01a215f4-5c5c-7157-b60f-fd1096e2e6d3/main_about/1795664668582-rmzam4lfzt.jpg",
-                      "sortOrder": 2,
+                      "id": "01a2979d-78fd-777a-bfc1-cd1f5c7cca7b",
+                      "url": "https://jlnjajtcnyqupfaqjerz.supabase.co/storage/v1/object/public/app-images/homepage/01a215f4-5c5c-7157-b60f-fd1096e2e6d3/main_about/1797840009167-8vgvxaj5in.jpg",
+                      "sortOrder": 4,
                       "description": "",
                       "isSelected": true,
                       "blockId": "f96f3f5e-540c-424b-b4eb-b3423de11c19"
                     }
                   ],
                   "blockId": "f96f3f5e-540c-424b-b4eb-b3423de11c19",
-                  "description": "Stay with your beloved companion\nIn a clean, cozy cabin.\nEnjoy a happy moment with your companion."
-                },
-                {
-                  "title": "Romantic Ocean View Pension",
-                  "images": [
-                    {
-                      "id": "01a215f4-7e79-7f2c-8d75-a863b8b4eb55",
-                      "url": "https://jlnjajtcnyqupfaqjerz.supabase.co/storage/v1/object/public/app-images/homepage/01a215f4-5c5c-7157-b60f-fd1096e2e6d3/main_about/1795664668596-ngns8j901a.jpg",
-                      "sortOrder": 3,
-                      "description": "",
-                      "isSelected": true,
-                      "blockId": "1ef4697c-c2c9-4605-a92b-061fa64dd435"
-                    }
-                  ],
-                  "blockId": "1ef4697c-c2c9-4605-a92b-061fa64dd435",
-                  "description": "Stay with your beloved companion\nIn a clean, cozy cabin.\nEnjoy a happy moment with your companion."
-                },
-                {
-                  "title": "",
-                  "images": [
-                    {
-                      "id": "01a215f4-7e83-73e7-a351-d7c26d1a2ceb",
-                      "url": "https://jlnjajtcnyqupfaqjerz.supabase.co/storage/v1/object/public/app-images/homepage/01a215f4-5c5c-7157-b60f-fd1096e2e6d3/main_about/1795664668564-nrpsfu37d2.jpg",
-                      "sortOrder": 4,
-                      "description": "",
-                      "isSelected": true,
-                      "blockId": "cde3e391-af77-41c1-9563-1eb1a8a1bf18"
-                    }
-                  ],
-                  "blockId": "cde3e391-af77-41c1-9563-1eb1a8a1bf18",
-                  "description": ""
+                  "description": "여유로운 공간에서 즐기는 식사 시간"
                 }
               ]
             }
@@ -1804,7 +1799,7 @@
             {
               "id": "01a2979a-79be-754c-8b34-8e5ead3f46ef",
               "url": "https://jlnjajtcnyqupfaqjerz.supabase.co/storage/v1/object/public/app-images/homepage/01a215f4-5c5c-7157-b60f-fd1096e2e6d3/roomtype_interior/1797839812234-kl5tu0dex7.jpg",
-              "sortOrder": 31,
+              "sortOrder": 30,
               "description": "",
               "isSelected": true,
               "blockId": "25d74e8d-f914-47d3-a821-2ed8e71589c5",
@@ -1813,7 +1808,7 @@
             {
               "id": "01a2979a-7be4-74a9-840a-4cb429d2bb4f",
               "url": "https://jlnjajtcnyqupfaqjerz.supabase.co/storage/v1/object/public/app-images/homepage/01a215f4-5c5c-7157-b60f-fd1096e2e6d3/roomtype_interior/1797839812231-5k25b1ww8k.jpg",
-              "sortOrder": 32,
+              "sortOrder": 31,
               "description": "",
               "isSelected": true,
               "blockId": "25d74e8d-f914-47d3-a821-2ed8e71589c5",
@@ -1822,7 +1817,7 @@
             {
               "id": "01a2979a-79e1-7b4a-826e-d4de923a9783",
               "url": "https://jlnjajtcnyqupfaqjerz.supabase.co/storage/v1/object/public/app-images/homepage/01a215f4-5c5c-7157-b60f-fd1096e2e6d3/roomtype_interior/1797839812251-e6yng8ss5g.jpg",
-              "sortOrder": 33,
+              "sortOrder": 32,
               "description": "",
               "isSelected": true,
               "blockId": "25d74e8d-f914-47d3-a821-2ed8e71589c5",
@@ -1831,7 +1826,7 @@
             {
               "id": "01a2979a-79db-7ca3-8499-423f4209b4ee",
               "url": "https://jlnjajtcnyqupfaqjerz.supabase.co/storage/v1/object/public/app-images/homepage/01a215f4-5c5c-7157-b60f-fd1096e2e6d3/roomtype_interior/1797839812255-og5eehc2zw.jpg",
-              "sortOrder": 34,
+              "sortOrder": 33,
               "description": "",
               "isSelected": true,
               "blockId": "25d74e8d-f914-47d3-a821-2ed8e71589c5",
@@ -1840,7 +1835,7 @@
             {
               "id": "01a2979a-79ef-7d7b-a948-4306743819ab",
               "url": "https://jlnjajtcnyqupfaqjerz.supabase.co/storage/v1/object/public/app-images/homepage/01a215f4-5c5c-7157-b60f-fd1096e2e6d3/roomtype_interior/1797839812278-527zr3zfu1.jpg",
-              "sortOrder": 35,
+              "sortOrder": 34,
               "description": "",
               "isSelected": true,
               "blockId": "25d74e8d-f914-47d3-a821-2ed8e71589c5",
@@ -1849,7 +1844,7 @@
             {
               "id": "01a2979a-79e8-7b0b-812b-e76e9c9a01c8",
               "url": "https://jlnjajtcnyqupfaqjerz.supabase.co/storage/v1/object/public/app-images/homepage/01a215f4-5c5c-7157-b60f-fd1096e2e6d3/roomtype_interior/1797839812251-grhovpl4kp.jpg",
-              "sortOrder": 36,
+              "sortOrder": 35,
               "description": "",
               "isSelected": true,
               "blockId": "25d74e8d-f914-47d3-a821-2ed8e71589c5",
@@ -1858,7 +1853,7 @@
             {
               "id": "01a2979a-79a5-7aa2-bc22-e8913bd46f51",
               "url": "https://jlnjajtcnyqupfaqjerz.supabase.co/storage/v1/object/public/app-images/homepage/01a215f4-5c5c-7157-b60f-fd1096e2e6d3/roomtype_interior/1797839812253-1tsr8jan1m.jpg",
-              "sortOrder": 37,
+              "sortOrder": 36,
               "description": "",
               "isSelected": true,
               "blockId": "25d74e8d-f914-47d3-a821-2ed8e71589c5",

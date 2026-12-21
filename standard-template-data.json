@@ -1,7 +1,7 @@
 {
   "metadata": {
-    "version": "1.7.0",
-    "generatedAt": "2026-12-21T08:10:28.118511401Z",
+    "version": "1.8.0",
+    "generatedAt": "2026-12-21T08:18:33.460718896Z",
     "templateType": "trip_d2",
     "propertyId": "e39d0a29-5743-42d9-8031-d75a75082d2b",
     "homepageId": "01a215f4-5c5c-7157-b60f-fd1096e2e6d3"
@@ -22,7 +22,7 @@
     "checkin": "15:00",
     "checkout": "11:00",
     "checkInOutInfo": "[입퇴실안내]\n- 입실: 15시 00분\n- 퇴실: 11시 00분\n- 입실 마감시간: 22시 00분\n※ 저녁 10시 이후 입실 예정이신 경우에는 펜션 측에 반드시 사전연락 부탁드립니다.",
-    "usageGuide": "[입퇴실안내]\n- 입실: 15시 00분\n- 퇴실: 11시 00분\n- 입실 마감시간: 22시 00분\n※ 저녁 10시 이후 입실 예정이신 경우에는 펜션 측에 반드시 사전연락 부탁드립니다.\n\n[인원추가정보]\n[연령기준]\n- 성인: 8세 이상\n- 아동: 24개월 이상~8세 미만\n- 유아: 24개월 미만\n\n[추가 요금]\n- 전객실\n- 요금: 성인 1인 10,000원, 아동 1인 10,000원, 유아 1인 10,000원\n(1박기준/현장결제)\n※ 영, 유아도 추가 인원에 포함되며 이상 1만원의 추가 요금이 적용됩니다.\n\n[개별바베큐]\n- 이용 객실:전 객실\n- 이용 장소:개별테라스\n- 바베큐 형태:숯불 바베큐\n- 제공 구성:숯+그릴+집게+가위\n- 이용 요금: 2인 15,000원 / 3인 20,000원 / 4~5인 30,000원 / 6인 이상 50,000원 (1박기준/현장결제)\n- 신청 시간: ~ 20:00\n- 준비 소요시간: 40분이내\n- 이용 시간: 17:00 ~ 22:00\n- 우천 시: 이용 가능\n- 동계 시: 이용 가능\n- 강풍 시: 이용 가능\n\n[편의 및 주변 시설]\n- 와이파이 보유\n- 차량 20분 거리에 동막해수욕장 위치\n- 펜션 근처 바다에서 갯벌체험 가능(도구 개인지참)\n- 펜션 내 매점 운영\n- 차량 3분 거리 CU,GS,세븐일레븐 편의점\n- 차량 10분 거리 하나로마트\n\n[픽업]\n- 픽업 종류: 자체픽업\n- 장소: 화도터미널\n- 운영 시간: 15:00~19:00\n- 사전예약필요 - 입실 1일 전 사전 예약 필수\n- 제공픽업 - 자차\n- 픽업가능정원 - 최대 4명\n\n[교통편]\n인천 강화군 화도면 해안남로 2683\n네비게이션에 '강화도벧엘 펜션'을 검색해주세요",
+    "usageGuide": "[입퇴실안내]\n- 입실: 15시 00분\n- 퇴실: 11시 00분\n- 입실 마감시간: 22시 00분\n※ 저녁 10시 이후 입실 예정이신 경우에는 펜션 측에 반드시 사전연락 부탁드립니다.\n\n[인원추가정보]\n[연령기준]\n- 성인: 8세 이상\n- 아동: 24개월 이상~8세 미만\n- 유아: 24개월 미만\n\n[추가요금]\n- 결제방법: 후결제(현장결제)\n※ 영, 유아도 추가 인원에 포함되며 이상 1만원의 추가 요금이 적용됩니다.\n\n[개별바베큐]\n- 이용 객실:전 객실\n- 이용 장소:개별테라스\n- 바베큐 형태:숯불 바베큐\n- 제공 구성:숯+그릴+집게+가위\n- 이용 요금: 2인 15,000원 / 3인 20,000원 / 4~5인 30,000원 / 6인 이상 50,000원 (1박기준/현장결제)\n- 신청 시간: ~ 20:00\n- 준비 소요시간: 40분이내\n- 이용 시간: 17:00 ~ 22:00\n- 우천 시: 이용 가능\n- 동계 시: 이용 가능\n- 강풍 시: 이용 가능\n\n[편의 및 주변 시설]\n- 와이파이 보유\n- 차량 20분 거리에 동막해수욕장 위치\n- 펜션 근처 바다에서 갯벌체험 가능(도구 개인지참)\n- 펜션 내 매점 운영\n- 차량 3분 거리 CU,GS,세븐일레븐 편의점\n- 차량 10분 거리 하나로마트\n\n[픽업]\n- 픽업 종류: 자체픽업\n- 장소: 화도터미널\n- 운영 시간: 15:00~19:00\n- 사전예약필요 - 입실 1일 전 사전 예약 필수\n- 제공픽업 - 자차\n- 픽업가능정원 - 최대 4명\n\n[교통편]\n인천 강화군 화도면 해안남로 2683\n네비게이션에 '강화도벧엘 펜션'을 검색해주세요",
     "reservationGuide": "",
     "province": "도/시",
     "city": "시/군/구",
@@ -279,9 +279,9 @@
       {
         "thumbnail": [
           {
-            "id": "710c4161-84fe-4878-bb6b-e7c5b9c603ed",
-            "url": "https://bookingplay-media.s3.amazonaws.com/item_images/2026/08/06/Da8cEpgY9F3T.jpg",
-            "sortOrder": 0,
+            "id": "01a297ad-f05c-7bce-9a49-873c4bf3bd28",
+            "url": "https://bookingplay-media.s3.amazonaws.com/item_images/2026/12/21/HnYprQ3La1JV.jpg",
+            "sortOrder": 1,
             "description": "",
             "isSelected": true,
             "blockId": null
@@ -289,65 +289,65 @@
         ],
         "exterior": [
           {
-            "id": "e43346f4-cb4d-463c-b594-4e29da218b43",
-            "url": "https://bookingplay-media.s3.amazonaws.com/item_images/2026/08/06/xPDNyYHGcjEF.jpg",
-            "sortOrder": 0,
-            "description": "",
-            "isSelected": true,
-            "blockId": null
-          },
-          {
-            "id": "06163113-12a5-4c1e-a719-e707ba8653b1",
-            "url": "https://bookingplay-media.s3.amazonaws.com/item_images/2026/08/06/IWOE4JVnmvFC.jpg",
-            "sortOrder": 1,
-            "description": "",
-            "isSelected": true,
-            "blockId": null
-          },
-          {
-            "id": "2d57a39e-4591-478f-9c67-f61c5556a695",
-            "url": "https://bookingplay-media.s3.amazonaws.com/item_images/2026/08/06/agC03kyt6xSu.jpg",
+            "id": "01a297ad-f05d-7281-8f11-fb288ed5868b",
+            "url": "https://bookingplay-media.s3.amazonaws.com/item_images/2026/12/21/vP5JM0C6sNR3.jpg",
             "sortOrder": 2,
             "description": "",
             "isSelected": true,
             "blockId": null
           },
           {
-            "id": "f312203c-d360-494f-b5a6-b0504a33d8b8",
-            "url": "https://bookingplay-media.s3.amazonaws.com/item_images/2026/08/06/x0mRNvQkdfCX.jpg",
+            "id": "01a297ad-f05d-7320-86eb-4dd68fd7c3f6",
+            "url": "https://bookingplay-media.s3.amazonaws.com/item_images/2026/12/21/UvgEMaIxfOYn.jpg",
             "sortOrder": 3,
             "description": "",
             "isSelected": true,
             "blockId": null
           },
           {
-            "id": "4c6c2d19-cdcf-4687-965b-be937b175c0d",
-            "url": "https://bookingplay-media.s3.amazonaws.com/item_images/2026/08/06/fKQoRHmae5xT.jpg",
+            "id": "01a297ad-f05d-7368-b98a-2ccdd164edca",
+            "url": "https://bookingplay-media.s3.amazonaws.com/item_images/2026/12/21/SmHCO17MWLd3.jpg",
             "sortOrder": 4,
             "description": "",
             "isSelected": true,
             "blockId": null
           },
           {
-            "id": "1adac988-119d-4ef0-861c-840fa4a828b6",
-            "url": "https://bookingplay-media.s3.amazonaws.com/item_images/2026/08/06/8wP29AkiVbHI.jpg",
+            "id": "01a297ad-f05d-738d-89a7-c2dd79102943",
+            "url": "https://bookingplay-media.s3.amazonaws.com/item_images/2026/12/21/Mgn5yP3TtilW.jpg",
             "sortOrder": 5,
             "description": "",
             "isSelected": true,
             "blockId": null
           },
           {
-            "id": "e6886144-fa74-4d27-a114-218df43f15bb",
-            "url": "https://bookingplay-media.s3.amazonaws.com/item_images/2026/08/06/WRekZUop8PHw.jpg",
+            "id": "01a297ad-f05d-73d4-aa22-94daa6624424",
+            "url": "https://bookingplay-media.s3.amazonaws.com/item_images/2026/12/21/jbEtNAWeOlMw.jpg",
             "sortOrder": 6,
             "description": "",
             "isSelected": true,
             "blockId": null
           },
           {
-            "id": "cdcf0cc6-f5df-4658-9452-b0e26b18840c",
-            "url": "https://bookingplay-media.s3.amazonaws.com/item_images/2026/08/06/TVznXaI3Uof4.jpg",
+            "id": "01a297ad-f05d-73f7-be1c-35247ea95752",
+            "url": "https://bookingplay-media.s3.amazonaws.com/item_images/2026/12/21/IJG2LhovjuA4.jpg",
             "sortOrder": 7,
+            "description": "",
+            "isSelected": true,
+            "blockId": null
+          },
+          {
+            "id": "01a297ad-f05d-7419-92e6-3271149cc261",
+            "url": "https://bookingplay-media.s3.amazonaws.com/item_images/2026/12/21/H0ZjTycn854M.jpg",
+            "sortOrder": 8,
+            "description": "",
+            "isSelected": true,
+            "blockId": null
+          },
+          {
+            "id": "01a297ad-f05d-743e-858a-e2610fb76caf",
+            "url": "https://bookingplay-media.s3.amazonaws.com/item_images/2026/12/21/NxryO12Zgjmn.jpg",
+            "sortOrder": 9,
             "description": "",
             "isSelected": true,
             "blockId": null

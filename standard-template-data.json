@@ -1,7 +1,7 @@
 {
   "metadata": {
-    "version": "1.4.0",
-    "generatedAt": "2026-12-21T08:00:13.741300045Z",
+    "version": "1.5.0",
+    "generatedAt": "2026-12-21T08:01:28.116762177Z",
     "templateType": "trip_d2",
     "propertyId": "e39d0a29-5743-42d9-8031-d75a75082d2b",
     "homepageId": "01a215f4-5c5c-7157-b60f-fd1096e2e6d3"
@@ -1044,7 +1044,7 @@
                     {
                       "id": "01a2979d-79ff-7948-9138-60b9c69bd897",
                       "url": "https://jlnjajtcnyqupfaqjerz.supabase.co/storage/v1/object/public/app-images/homepage/01a215f4-5c5c-7157-b60f-fd1096e2e6d3/main_about/1797840009197-ctuwb7dcqo.jpg",
-                      "sortOrder": 2,
+                      "sortOrder": 0,
                       "description": "",
                       "isSelected": true,
                       "blockId": "8a2906f5-15cd-4491-9eb4-f5346908acfe"
@@ -1059,7 +1059,7 @@
                     {
                       "id": "01a2979d-79fa-78b3-9870-2b6971c5817f",
                       "url": "https://jlnjajtcnyqupfaqjerz.supabase.co/storage/v1/object/public/app-images/homepage/01a215f4-5c5c-7157-b60f-fd1096e2e6d3/main_about/1797840009169-hc8y9ix2ez.jpg",
-                      "sortOrder": 3,
+                      "sortOrder": 1,
                       "description": "",
                       "isSelected": true,
                       "blockId": "46019237-9f12-4433-ba0c-5865cad23fa1"
@@ -1074,7 +1074,7 @@
                     {
                       "id": "01a2979d-78fd-777a-bfc1-cd1f5c7cca7b",
                       "url": "https://jlnjajtcnyqupfaqjerz.supabase.co/storage/v1/object/public/app-images/homepage/01a215f4-5c5c-7157-b60f-fd1096e2e6d3/main_about/1797840009167-8vgvxaj5in.jpg",
-                      "sortOrder": 4,
+                      "sortOrder": 2,
                       "description": "",
                       "isSelected": true,
                       "blockId": "f96f3f5e-540c-424b-b4eb-b3423de11c19"
@@ -1082,6 +1082,21 @@
                   ],
                   "blockId": "f96f3f5e-540c-424b-b4eb-b3423de11c19",
                   "description": "여유로운 공간에서 즐기는 식사 시간"
+                },
+                {
+                  "title": "Romantic \nOcean View Pension",
+                  "images": [
+                    {
+                      "id": "01a2979e-a485-720f-857f-dff80141a0c8",
+                      "url": "https://jlnjajtcnyqupfaqjerz.supabase.co/storage/v1/object/public/app-images/homepage/01a215f4-5c5c-7157-b60f-fd1096e2e6d3/main_about/1797840085660-09we4mqib6.jpg",
+                      "sortOrder": 3,
+                      "description": "",
+                      "isSelected": true,
+                      "blockId": "76319e17-1aa0-41bf-92a3-8121495b794b"
+                    }
+                  ],
+                  "blockId": "76319e17-1aa0-41bf-92a3-8121495b794b",
+                  "description": "Stay with your beloved companion \nIn a clean, cozy cabin. \nEnjoy a happy moment with your companion."
                 }
               ]
             }

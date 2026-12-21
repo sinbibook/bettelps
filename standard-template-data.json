@@ -1,7 +1,7 @@
 {
   "metadata": {
-    "version": "1.0.0",
-    "generatedAt": "2026-12-01T08:10:49.020035046Z",
+    "version": "1.1.0",
+    "generatedAt": "2026-12-21T07:44:06.509578862Z",
     "templateType": "trip_d2",
     "propertyId": "e39d0a29-5743-42d9-8031-d75a75082d2b",
     "homepageId": "01a215f4-5c5c-7157-b60f-fd1096e2e6d3"
@@ -22,7 +22,7 @@
     "checkin": "15:00",
     "checkout": "11:00",
     "checkInOutInfo": "[입퇴실안내]\n- 입실: 15시 00분\n- 퇴실: 11시 00분\n- 입실 마감시간: 22시 00분\n※ 저녁 10시 이후 입실 예정이신 경우에는 펜션 측에 반드시 사전연락 부탁드립니다.",
-    "usageGuide": "[입퇴실안내]\n- 입실: 15시 00분\n- 퇴실: 11시 00분\n- 입실 마감시간: 22시 00분\n※ 저녁 10시 이후 입실 예정이신 경우에는 펜션 측에 반드시 사전연락 부탁드립니다.\n\n[인원추가정보]\n[연령기준]\n- 성인: 8세 이상\n- 아동: 24개월 이상~8세 미만\n- 유아: 24개월 미만\n\n[추가요금]\n- 결제방법: 후결제(현장결제)\n※ 영, 유아도 추가 인원에 포함되며 이상 1만원의 추가 요금이 적용됩니다.\n\n[개별바베큐]\n- 이용 객실:전 객실\n- 이용 장소:개별테라스\n- 바베큐 형태:숯불 바베큐\n- 제공 구성:숯+그릴+집게+가위\n- 이용 요금: 2인 15,000원 / 3인 20,000원 / 4~5인 30,000원 / 6인 이상 50,000원 (1박기준/현장결제)\n- 신청 시간: ~ 20:00\n- 준비 소요시간: 40분이내\n- 이용 시간: 17:00 ~ 22:00\n- 우천 시: 이용 가능\n- 동계 시: 이용 가능\n- 강풍 시: 이용 가능\n\n[편의 및 주변 시설]\n- 와이파이 보유\n- 차량 20분 거리에 동막해수욕장 위치\n- 펜션 근처 바다에서 갯벌체험 가능(도구 개인지참)\n- 펜션 내 매점 운영\n- 차량 3분 거리 CU,GS,세븐일레븐 편의점\n- 차량 10분 거리 하나로마트\n\n[픽업]\n- 픽업 종류: 자체픽업\n- 장소: 화도터미널\n- 운영 시간: 15:00~19:00\n- 사전예약필요 - 입실 1일 전 사전 예약 필수\n- 제공픽업 - 자차\n- 픽업가능정원 - 최대 4명\n\n[교통편]\n인천 강화군 화도면 해안남로 2683\n네비게이션에 '강화도벧엘 펜션'을 검색해주세요",
+    "usageGuide": "[입퇴실안내]\n- 입실: 15시 00분\n- 퇴실: 11시 00분\n- 입실 마감시간: 22시 00분\n※ 저녁 10시 이후 입실 예정이신 경우에는 펜션 측에 반드시 사전연락 부탁드립니다.\n\n[인원추가정보]\n[연령기준]\n- 성인: 8세 이상\n- 아동: 24개월 이상~8세 미만\n- 유아: 24개월 미만\n\n[추가 요금]\n- 전객실\n- 요금: 성인 1인 10,000원, 아동 1인 10,000원, 유아 1인 10,000원\n(1박기준/현장결제)\n※ 영, 유아도 추가 인원에 포함되며 이상 1만원의 추가 요금이 적용됩니다.\n\n[개별바베큐]\n- 이용 객실:전 객실\n- 이용 장소:개별테라스\n- 바베큐 형태:숯불 바베큐\n- 제공 구성:숯+그릴+집게+가위\n- 이용 요금: 2인 15,000원 / 3인 20,000원 / 4~5인 30,000원 / 6인 이상 50,000원 (1박기준/현장결제)\n- 신청 시간: ~ 20:00\n- 준비 소요시간: 40분이내\n- 이용 시간: 17:00 ~ 22:00\n- 우천 시: 이용 가능\n- 동계 시: 이용 가능\n- 강풍 시: 이용 가능\n\n[편의 및 주변 시설]\n- 와이파이 보유\n- 차량 20분 거리에 동막해수욕장 위치\n- 펜션 근처 바다에서 갯벌체험 가능(도구 개인지참)\n- 펜션 내 매점 운영\n- 차량 3분 거리 CU,GS,세븐일레븐 편의점\n- 차량 10분 거리 하나로마트\n\n[픽업]\n- 픽업 종류: 자체픽업\n- 장소: 화도터미널\n- 운영 시간: 15:00~19:00\n- 사전예약필요 - 입실 1일 전 사전 예약 필수\n- 제공픽업 - 자차\n- 픽업가능정원 - 최대 4명\n\n[교통편]\n인천 강화군 화도면 해안남로 2683\n네비게이션에 '강화도벧엘 펜션'을 검색해주세요",
     "reservationGuide": "",
     "province": "도/시",
     "city": "시/군/구",
@@ -75,40 +75,81 @@
     },
     "facilities": [
       {
-        "id": "68d835a4-6a95-49c5-a6a1-529459bb5517",
-        "name": "개별바베큐",
+        "id": "01a2978b-d323-770e-a744-76be5f68bfca",
+        "name": "오션뷰",
         "description": "",
-        "usageGuide": "- 이용 객실:전 객실\n- 이용 장소:개별테라스\n- 바베큐 형태:숯불 바베큐\n- 제공 구성:숯+그릴+집게+가위\n- 이용 요금: 2인 15,000원 / 3인 20,000원 / 4~5인 30,000원 / 6인 이상 50,000원 (1박기준/현장결제)\n- 신청 시간: ~ 20:00\n- 준비 소요시간: 40분이내\n- 이용 시간: 17:00 ~ 22:00\n- 우천 시: 이용 가능\n- 동계 시: 이용 가능\n- 강풍 시: 이용 가능",
+        "usageGuide": "",
         "displayOrder": 0,
         "images": [
           {
-            "id": "01a211aa-8f06-7389-939c-c115862428dc",
-            "url": "https://jlnjajtcnyqupfaqjerz.supabase.co/storage/v1/object/public/app-images/facility/68d835a4-6a95-49c5-a6a1-529459bb5517/main/1795592719259-hhkrec600d.webp",
+            "id": "01a2978b-e9ae-7aee-8acd-daa42cd70bb8",
+            "url": "https://jlnjajtcnyqupfaqjerz.supabase.co/storage/v1/object/public/app-images/facility/01a2978b-d323-770e-a744-76be5f68bfca/main/1797838858348-oth0rm0qle.jpg",
             "sortOrder": 0,
             "description": "",
             "isSelected": true,
             "blockId": null
           },
           {
-            "id": "01a211aa-8e82-72c5-810e-36f1edc25dd8",
-            "url": "https://jlnjajtcnyqupfaqjerz.supabase.co/storage/v1/object/public/app-images/facility/68d835a4-6a95-49c5-a6a1-529459bb5517/main/1795592719303-3p0dnujmh0.webp",
+            "id": "01a2978b-ea06-72d5-a926-619d79c2e0ad",
+            "url": "https://jlnjajtcnyqupfaqjerz.supabase.co/storage/v1/object/public/app-images/facility/01a2978b-d323-770e-a744-76be5f68bfca/main/1797838858349-vv9k2dabaa.jpg",
             "sortOrder": 1,
             "description": "",
             "isSelected": true,
             "blockId": null
           },
           {
-            "id": "01a211aa-8f7b-79fc-a617-932aaab45d9c",
-            "url": "https://jlnjajtcnyqupfaqjerz.supabase.co/storage/v1/object/public/app-images/facility/68d835a4-6a95-49c5-a6a1-529459bb5517/main/1795592719265-vpywunwb13.webp",
+            "id": "01a2978b-ea00-7888-bc1f-49cb7be031ae",
+            "url": "https://jlnjajtcnyqupfaqjerz.supabase.co/storage/v1/object/public/app-images/facility/01a2978b-d323-770e-a744-76be5f68bfca/main/1797838858340-ekocgg1dlr.jpg",
             "sortOrder": 2,
             "description": "",
             "isSelected": true,
             "blockId": null
           },
           {
-            "id": "01a211aa-8dd7-7590-b87b-5dee53eae3d5",
-            "url": "https://jlnjajtcnyqupfaqjerz.supabase.co/storage/v1/object/public/app-images/facility/68d835a4-6a95-49c5-a6a1-529459bb5517/main/1795592719252-fxj4lhocja.webp",
+            "id": "01a2978b-ea00-7c06-9a14-6b9a7e230963",
+            "url": "https://jlnjajtcnyqupfaqjerz.supabase.co/storage/v1/object/public/app-images/facility/01a2978b-d323-770e-a744-76be5f68bfca/main/1797838858340-pyvtme9a7v.jpg",
             "sortOrder": 3,
+            "description": "",
+            "isSelected": true,
+            "blockId": null
+          },
+          {
+            "id": "01a2978c-4587-7b16-9ad8-91d4d414996d",
+            "url": "https://jlnjajtcnyqupfaqjerz.supabase.co/storage/v1/object/public/app-images/facility/01a2978b-d323-770e-a744-76be5f68bfca/main/1797838881858-4yodr5sbez.jpg",
+            "sortOrder": 4,
+            "description": "",
+            "isSelected": true,
+            "blockId": null
+          }
+        ]
+      },
+      {
+        "id": "68d835a4-6a95-49c5-a6a1-529459bb5517",
+        "name": "개별바베큐",
+        "description": "",
+        "usageGuide": "- 이용 객실:전 객실\n- 이용 장소:개별테라스\n- 바베큐 형태:숯불 바베큐\n- 제공 구성:숯+그릴+집게+가위\n- 이용 요금: 2인 15,000원 / 3인 20,000원 / 4~5인 30,000원 / 6인 이상 50,000원 (1박기준/현장결제)\n- 신청 시간: ~ 20:00\n- 준비 소요시간: 40분이내\n- 이용 시간: 17:00 ~ 22:00\n- 우천 시: 이용 가능\n- 동계 시: 이용 가능\n- 강풍 시: 이용 가능",
+        "displayOrder": 1,
+        "images": [
+          {
+            "id": "01a2978b-e818-7eaf-8270-164fe82ec751",
+            "url": "https://jlnjajtcnyqupfaqjerz.supabase.co/storage/v1/object/public/app-images/facility/68d835a4-6a95-49c5-a6a1-529459bb5517/main/1797838857756-ukqoh0n0i6.jpg",
+            "sortOrder": 0,
+            "description": "",
+            "isSelected": true,
+            "blockId": null
+          },
+          {
+            "id": "01a2978b-e7a5-704c-80e2-cf79c157ca03",
+            "url": "https://jlnjajtcnyqupfaqjerz.supabase.co/storage/v1/object/public/app-images/facility/68d835a4-6a95-49c5-a6a1-529459bb5517/main/1797838857745-vd1skq7052.jpg",
+            "sortOrder": 1,
+            "description": "",
+            "isSelected": true,
+            "blockId": null
+          },
+          {
+            "id": "01a2978b-e7ae-7bcb-bed9-1b82c6397ab3",
+            "url": "https://jlnjajtcnyqupfaqjerz.supabase.co/storage/v1/object/public/app-images/facility/68d835a4-6a95-49c5-a6a1-529459bb5517/main/1797838857749-3aei2mzbk2.jpg",
+            "sortOrder": 2,
             "description": "",
             "isSelected": true,
             "blockId": null
@@ -120,20 +161,12 @@
         "name": "편의 및 주변 시설",
         "description": "[갯벌체험]\n펜션 바로 앞에 자리한 갯벌에서 갯벌체험이 가능합니다.\n자유롭게 해산물도 채취하시고 망둥어 낚시도 즐겨 보세요!\n※ 체험에 필요하신 도구는 개인지참 해주시기 바랍니다.\n\n[황금빛 낙조]\n황금빛으로 물드는 하늘과 찬란하게 바다에 비치는 태양이 아름다운\n환상적인 낙조를 볼수있는 강화의 낙조명소가 펜션 가까이에 위치해 있습니다.\n※ 낙조명소 : 장화리일몰조망지(자동차로 약4분거리), 해넘이마을(자동차로 약3분거리)\n\n[펜션주변상가]\n펜션 근처에 식당과 카페, 마트, 편의점이 있어 편리하게 이용하실수 있습니다.\nㆍ 횟집 : 각종 신선한 회를 드실수 있는 횟집 ( 차량으로 약 2분, 횟집픽업가능 )\nㆍ 식당 : 해물탕이 주메뉴인 식당 ( 도보로 약 5분 이내 )\nㆍ 카페 : 펜션 바로 앞에 카페가 있습니다. 따듯한 차 한잔의 여유를 즐겨보세요.\nㆍ 마트 : 농협 하나로 마트 ( 차량으로 약 10~12분 )\nㆍ 편의점 : CU, GS, 세븐일레븐 등 ( 차량으로 약 3~4분 )",
         "usageGuide": "- 와이파이 보유\n- 차량 20분 거리에 동막해수욕장 위치\n- 펜션 근처 바다에서 갯벌체험 가능(도구 개인지참)\n- 펜션 내 매점 운영\n- 차량 3분 거리 CU,GS,세븐일레븐 편의점\n- 차량 10분 거리 하나로마트",
-        "displayOrder": 1,
+        "displayOrder": 2,
         "images": [
-          {
-            "id": "01a211aa-8e8f-74a6-866b-a4056094e813",
-            "url": "https://jlnjajtcnyqupfaqjerz.supabase.co/storage/v1/object/public/app-images/facility/ba44ac44-2602-49fe-b670-880ff6312fed/main/1795592719223-xqcueri7vn.webp",
-            "sortOrder": 0,
-            "description": "",
-            "isSelected": true,
-            "blockId": null
-          },
           {
             "id": "01a211aa-9103-750a-859d-7d842acf62a3",
             "url": "https://jlnjajtcnyqupfaqjerz.supabase.co/storage/v1/object/public/app-images/facility/ba44ac44-2602-49fe-b670-880ff6312fed/main/1795592720099-chh096gs2l.webp",
-            "sortOrder": 1,
+            "sortOrder": 0,
             "description": "",
             "isSelected": true,
             "blockId": null
@@ -141,7 +174,7 @@
           {
             "id": "01a211aa-9061-7c2a-9d24-6e9986de8259",
             "url": "https://jlnjajtcnyqupfaqjerz.supabase.co/storage/v1/object/public/app-images/facility/ba44ac44-2602-49fe-b670-880ff6312fed/main/1795592719921-dt66eyrvmy.webp",
-            "sortOrder": 2,
+            "sortOrder": 1,
             "description": "",
             "isSelected": true,
             "blockId": null
@@ -149,7 +182,7 @@
           {
             "id": "01a211aa-90f6-77be-8072-b4b195d146f3",
             "url": "https://jlnjajtcnyqupfaqjerz.supabase.co/storage/v1/object/public/app-images/facility/ba44ac44-2602-49fe-b670-880ff6312fed/main/1795592720213-ox6wzx47m2.webp",
-            "sortOrder": 3,
+            "sortOrder": 2,
             "description": "",
             "isSelected": true,
             "blockId": null
@@ -157,7 +190,7 @@
           {
             "id": "01a211aa-92b6-7945-b07f-44b62193de2e",
             "url": "https://jlnjajtcnyqupfaqjerz.supabase.co/storage/v1/object/public/app-images/facility/ba44ac44-2602-49fe-b670-880ff6312fed/main/1795592720734-da4owx8qhr.webp",
-            "sortOrder": 4,
+            "sortOrder": 3,
             "description": "",
             "isSelected": true,
             "blockId": null
@@ -165,7 +198,7 @@
           {
             "id": "01a211aa-9362-7491-9569-f37265697849",
             "url": "https://jlnjajtcnyqupfaqjerz.supabase.co/storage/v1/object/public/app-images/facility/ba44ac44-2602-49fe-b670-880ff6312fed/main/1795592720688-qaqs7z7pnn.webp",
-            "sortOrder": 5,
+            "sortOrder": 4,
             "description": "",
             "isSelected": true,
             "blockId": null
@@ -173,7 +206,7 @@
           {
             "id": "01a211aa-9272-7fa0-987c-b6496dc8abc0",
             "url": "https://jlnjajtcnyqupfaqjerz.supabase.co/storage/v1/object/public/app-images/facility/ba44ac44-2602-49fe-b670-880ff6312fed/main/1795592720594-ibg3a1en3d.webp",
-            "sortOrder": 6,
+            "sortOrder": 5,
             "description": "",
             "isSelected": true,
             "blockId": null
@@ -181,7 +214,7 @@
           {
             "id": "01a211aa-91c9-755b-975d-3bccbb094a7c",
             "url": "https://jlnjajtcnyqupfaqjerz.supabase.co/storage/v1/object/public/app-images/facility/ba44ac44-2602-49fe-b670-880ff6312fed/main/1795592720536-5ml9dkw0nr.webp",
-            "sortOrder": 7,
+            "sortOrder": 6,
             "description": "",
             "isSelected": true,
             "blockId": null
@@ -248,7 +281,7 @@
           {
             "id": "710c4161-84fe-4878-bb6b-e7c5b9c603ed",
             "url": "https://bookingplay-media.s3.amazonaws.com/item_images/2026/08/06/Da8cEpgY9F3T.jpg",
-            "sortOrder": 1,
+            "sortOrder": 0,
             "description": "",
             "isSelected": true,
             "blockId": null
@@ -258,7 +291,7 @@
           {
             "id": "e43346f4-cb4d-463c-b594-4e29da218b43",
             "url": "https://bookingplay-media.s3.amazonaws.com/item_images/2026/08/06/xPDNyYHGcjEF.jpg",
-            "sortOrder": 2,
+            "sortOrder": 0,
             "description": "",
             "isSelected": true,
             "blockId": null
@@ -266,7 +299,7 @@
           {
             "id": "06163113-12a5-4c1e-a719-e707ba8653b1",
             "url": "https://bookingplay-media.s3.amazonaws.com/item_images/2026/08/06/IWOE4JVnmvFC.jpg",
-            "sortOrder": 3,
+            "sortOrder": 1,
             "description": "",
             "isSelected": true,
             "blockId": null
@@ -274,7 +307,7 @@
           {
             "id": "2d57a39e-4591-478f-9c67-f61c5556a695",
             "url": "https://bookingplay-media.s3.amazonaws.com/item_images/2026/08/06/agC03kyt6xSu.jpg",
-            "sortOrder": 4,
+            "sortOrder": 2,
             "description": "",
             "isSelected": true,
             "blockId": null
@@ -282,7 +315,7 @@
           {
             "id": "f312203c-d360-494f-b5a6-b0504a33d8b8",
             "url": "https://bookingplay-media.s3.amazonaws.com/item_images/2026/08/06/x0mRNvQkdfCX.jpg",
-            "sortOrder": 5,
+            "sortOrder": 3,
             "description": "",
             "isSelected": true,
             "blockId": null
@@ -290,7 +323,7 @@
           {
             "id": "4c6c2d19-cdcf-4687-965b-be937b175c0d",
             "url": "https://bookingplay-media.s3.amazonaws.com/item_images/2026/08/06/fKQoRHmae5xT.jpg",
-            "sortOrder": 6,
+            "sortOrder": 4,
             "description": "",
             "isSelected": true,
             "blockId": null
@@ -298,7 +331,7 @@
           {
             "id": "1adac988-119d-4ef0-861c-840fa4a828b6",
             "url": "https://bookingplay-media.s3.amazonaws.com/item_images/2026/08/06/8wP29AkiVbHI.jpg",
-            "sortOrder": 7,
+            "sortOrder": 5,
             "description": "",
             "isSelected": true,
             "blockId": null
@@ -306,7 +339,7 @@
           {
             "id": "e6886144-fa74-4d27-a114-218df43f15bb",
             "url": "https://bookingplay-media.s3.amazonaws.com/item_images/2026/08/06/WRekZUop8PHw.jpg",
-            "sortOrder": 8,
+            "sortOrder": 6,
             "description": "",
             "isSelected": true,
             "blockId": null
@@ -314,7 +347,7 @@
           {
             "id": "cdcf0cc6-f5df-4658-9452-b0e26b18840c",
             "url": "https://bookingplay-media.s3.amazonaws.com/item_images/2026/08/06/TVznXaI3Uof4.jpg",
-            "sortOrder": 9,
+            "sortOrder": 7,
             "description": "",
             "isSelected": true,
             "blockId": null
@@ -806,89 +839,73 @@
                 "title": "",
                 "images": [
                   {
-                    "id": "01a215f4-7db5-71cc-8496-d31df671529d",
-                    "url": "https://jlnjajtcnyqupfaqjerz.supabase.co/storage/v1/object/public/app-images/homepage/01a215f4-5c5c-7157-b60f-fd1096e2e6d3/index_hero/1795664666269-r0kalerjk4.jpg",
+                    "id": "01a2978e-c204-711a-b18a-56201c0006c9",
+                    "url": "https://jlnjajtcnyqupfaqjerz.supabase.co/storage/v1/object/public/app-images/homepage/01a215f4-5c5c-7157-b60f-fd1096e2e6d3/index_hero/1797839044348-wfax7rrf9e.jpg",
                     "sortOrder": 0,
                     "description": "",
                     "isSelected": true,
                     "blockId": null
                   },
                   {
-                    "id": "01a215f4-7dad-74a7-b7df-f8d99eafdcff",
-                    "url": "https://jlnjajtcnyqupfaqjerz.supabase.co/storage/v1/object/public/app-images/homepage/01a215f4-5c5c-7157-b60f-fd1096e2e6d3/index_hero/1795664666125-3m8ffmxb4p.jpg",
+                    "id": "01a2978e-c0be-7ad0-9c91-a169eee463bc",
+                    "url": "https://jlnjajtcnyqupfaqjerz.supabase.co/storage/v1/object/public/app-images/homepage/01a215f4-5c5c-7157-b60f-fd1096e2e6d3/index_hero/1797839044355-vsnykglyxp.jpg",
                     "sortOrder": 1,
                     "description": "",
                     "isSelected": true,
                     "blockId": null
                   },
                   {
-                    "id": "01a215f4-7db5-7c73-90e8-3e967de958a9",
-                    "url": "https://jlnjajtcnyqupfaqjerz.supabase.co/storage/v1/object/public/app-images/homepage/01a215f4-5c5c-7157-b60f-fd1096e2e6d3/index_hero/1795664666076-ptbce9ot63.webp",
+                    "id": "01a2978e-c097-75fb-841b-5c51db5d2f45",
+                    "url": "https://jlnjajtcnyqupfaqjerz.supabase.co/storage/v1/object/public/app-images/homepage/01a215f4-5c5c-7157-b60f-fd1096e2e6d3/index_hero/1797839044366-z1dgn0zlt5.jpg",
                     "sortOrder": 2,
                     "description": "",
                     "isSelected": true,
                     "blockId": null
                   },
                   {
-                    "id": "01a215f4-7db6-71bb-9d61-81fd3baffee2",
-                    "url": "https://jlnjajtcnyqupfaqjerz.supabase.co/storage/v1/object/public/app-images/homepage/01a215f4-5c5c-7157-b60f-fd1096e2e6d3/index_hero/1795664666127-fi76qe8r2y.webp",
+                    "id": "01a2978e-c0c9-7323-b0fa-1821d6f0a632",
+                    "url": "https://jlnjajtcnyqupfaqjerz.supabase.co/storage/v1/object/public/app-images/homepage/01a215f4-5c5c-7157-b60f-fd1096e2e6d3/index_hero/1797839044367-jkfkol33qk.jpg",
                     "sortOrder": 3,
                     "description": "",
                     "isSelected": true,
                     "blockId": null
                   },
                   {
-                    "id": "01a215f4-7db5-771a-b1f0-dcd9e643cb13",
-                    "url": "https://jlnjajtcnyqupfaqjerz.supabase.co/storage/v1/object/public/app-images/homepage/01a215f4-5c5c-7157-b60f-fd1096e2e6d3/index_hero/1795664666126-sww34pzi60.webp",
+                    "id": "01a2978e-c02e-763f-af19-413b520c5dc7",
+                    "url": "https://jlnjajtcnyqupfaqjerz.supabase.co/storage/v1/object/public/app-images/homepage/01a215f4-5c5c-7157-b60f-fd1096e2e6d3/index_hero/1797839044360-gt62tzruz1.jpg",
                     "sortOrder": 4,
                     "description": "",
                     "isSelected": true,
                     "blockId": null
                   },
                   {
-                    "id": "01a215f4-7dcf-702e-9627-778a7ff7e727",
-                    "url": "https://jlnjajtcnyqupfaqjerz.supabase.co/storage/v1/object/public/app-images/homepage/01a215f4-5c5c-7157-b60f-fd1096e2e6d3/index_hero/1795664666126-c7wpikeqqx.webp",
+                    "id": "01a2978e-c013-7bf7-99db-188b79b442c6",
+                    "url": "https://jlnjajtcnyqupfaqjerz.supabase.co/storage/v1/object/public/app-images/homepage/01a215f4-5c5c-7157-b60f-fd1096e2e6d3/index_hero/1797839044357-4mhi5ospfl.jpg",
                     "sortOrder": 5,
                     "description": "",
                     "isSelected": true,
                     "blockId": null
                   },
                   {
-                    "id": "01a215f4-7dd9-7bd4-bc89-316a023696aa",
-                    "url": "https://jlnjajtcnyqupfaqjerz.supabase.co/storage/v1/object/public/app-images/homepage/01a215f4-5c5c-7157-b60f-fd1096e2e6d3/index_hero/1795664666779-dd4vne8w4j.webp",
+                    "id": "01a2978e-c025-7c23-8a80-c2d681eea569",
+                    "url": "https://jlnjajtcnyqupfaqjerz.supabase.co/storage/v1/object/public/app-images/homepage/01a215f4-5c5c-7157-b60f-fd1096e2e6d3/index_hero/1797839044375-w473zwdki1.jpg",
                     "sortOrder": 6,
                     "description": "",
                     "isSelected": true,
                     "blockId": null
                   },
                   {
-                    "id": "01a215f4-7ddd-70fe-8fdc-8d7d9c2b21c1",
-                    "url": "https://jlnjajtcnyqupfaqjerz.supabase.co/storage/v1/object/public/app-images/homepage/01a215f4-5c5c-7157-b60f-fd1096e2e6d3/index_hero/1795664666810-ss8wq1gp7y.webp",
+                    "id": "01a2978e-c04c-7b5b-bb89-5ff1f77f15c1",
+                    "url": "https://jlnjajtcnyqupfaqjerz.supabase.co/storage/v1/object/public/app-images/homepage/01a215f4-5c5c-7157-b60f-fd1096e2e6d3/index_hero/1797839044364-r40smr0eby.jpg",
                     "sortOrder": 7,
                     "description": "",
                     "isSelected": true,
                     "blockId": null
                   },
                   {
-                    "id": "01a215f4-7de3-7604-9407-a1b716d8b00f",
-                    "url": "https://jlnjajtcnyqupfaqjerz.supabase.co/storage/v1/object/public/app-images/homepage/01a215f4-5c5c-7157-b60f-fd1096e2e6d3/index_hero/1795664666885-7nl3d9sf7x.jpg",
+                    "id": "01a2978e-c04e-7164-8249-7cb218ff18cd",
+                    "url": "https://jlnjajtcnyqupfaqjerz.supabase.co/storage/v1/object/public/app-images/homepage/01a215f4-5c5c-7157-b60f-fd1096e2e6d3/index_hero/1797839044373-ycwo6willm.jpg",
                     "sortOrder": 8,
-                    "description": "",
-                    "isSelected": true,
-                    "blockId": null
-                  },
-                  {
-                    "id": "01a215f4-7dde-770d-8baf-f2a320182dcf",
-                    "url": "https://jlnjajtcnyqupfaqjerz.supabase.co/storage/v1/object/public/app-images/homepage/01a215f4-5c5c-7157-b60f-fd1096e2e6d3/index_hero/1795664666948-2pubr28jzj.jpg",
-                    "sortOrder": 9,
-                    "description": "",
-                    "isSelected": true,
-                    "blockId": null
-                  },
-                  {
-                    "id": "01a215f4-7de0-71a5-b4db-1b0ff91841bd",
-                    "url": "https://jlnjajtcnyqupfaqjerz.supabase.co/storage/v1/object/public/app-images/homepage/01a215f4-5c5c-7157-b60f-fd1096e2e6d3/index_hero/1795664666973-5c56eak71y.jpg",
-                    "sortOrder": 10,
                     "description": "",
                     "isSelected": true,
                     "blockId": null
@@ -1427,8 +1444,8 @@
         "name": "강화도 벧엘 펜션",
         "images": [
           {
-            "id": "01a215f4-7ee4-7f2c-94b6-a89369b64b93",
-            "url": "https://jlnjajtcnyqupfaqjerz.supabase.co/storage/v1/object/public/app-images/homepage/01a215f4-5c5c-7157-b60f-fd1096e2e6d3/property_thumbnail/1795664670050-gxnoxrrxku.jpg",
+            "id": "01a2978e-c05a-7e3d-a68f-6c791adeb5f8",
+            "url": "https://jlnjajtcnyqupfaqjerz.supabase.co/storage/v1/object/public/app-images/homepage/01a215f4-5c5c-7157-b60f-fd1096e2e6d3/property_thumbnail/1797839044357-ejscvgi3yw.jpg",
             "sortOrder": 0,
             "description": "",
             "isSelected": true,
@@ -1436,8 +1453,8 @@
             "category": "property_thumbnail"
           },
           {
-            "id": "01a215f4-7ee4-7c58-ae5b-5bca85cc6180",
-            "url": "https://jlnjajtcnyqupfaqjerz.supabase.co/storage/v1/object/public/app-images/homepage/01a215f4-5c5c-7157-b60f-fd1096e2e6d3/property_exterior/1795664670251-gyy16u8upj.jpg",
+            "id": "01a2978e-c07e-77cb-84ea-25ba3c57e3af",
+            "url": "https://jlnjajtcnyqupfaqjerz.supabase.co/storage/v1/object/public/app-images/homepage/01a215f4-5c5c-7157-b60f-fd1096e2e6d3/property_exterior/1797839044371-ls24shcdo4.jpg",
             "sortOrder": 0,
             "description": "",
             "isSelected": true,
@@ -1445,8 +1462,8 @@
             "category": "property_exterior"
           },
           {
-            "id": "01a215f4-7ef5-79d3-9e08-246b43ae9875",
-            "url": "https://jlnjajtcnyqupfaqjerz.supabase.co/storage/v1/object/public/app-images/homepage/01a215f4-5c5c-7157-b60f-fd1096e2e6d3/property_exterior/1795664670370-72pg4hm6yc.jpg",
+            "id": "01a2978e-c038-794d-ae00-a5b371fa1b62",
+            "url": "https://jlnjajtcnyqupfaqjerz.supabase.co/storage/v1/object/public/app-images/homepage/01a215f4-5c5c-7157-b60f-fd1096e2e6d3/property_exterior/1797839044377-1kjf5qtkya.jpg",
             "sortOrder": 1,
             "description": "",
             "isSelected": true,
@@ -1454,8 +1471,8 @@
             "category": "property_exterior"
           },
           {
-            "id": "01a215f4-7ef5-7f77-bfdf-f4b5900e8bed",
-            "url": "https://jlnjajtcnyqupfaqjerz.supabase.co/storage/v1/object/public/app-images/homepage/01a215f4-5c5c-7157-b60f-fd1096e2e6d3/property_exterior/1795664670313-ym5ab0bcow.jpg",
+            "id": "01a2978e-c017-7ecb-927d-e52a45a04e75",
+            "url": "https://jlnjajtcnyqupfaqjerz.supabase.co/storage/v1/object/public/app-images/homepage/01a215f4-5c5c-7157-b60f-fd1096e2e6d3/property_exterior/1797839044381-eijspof7ba.jpg",
             "sortOrder": 2,
             "description": "",
             "isSelected": true,
@@ -1463,8 +1480,8 @@
             "category": "property_exterior"
           },
           {
-            "id": "01a215f4-7efe-72eb-838c-f27e0ce9b4a5",
-            "url": "https://jlnjajtcnyqupfaqjerz.supabase.co/storage/v1/object/public/app-images/homepage/01a215f4-5c5c-7157-b60f-fd1096e2e6d3/property_exterior/1795664670378-s60ox9nyfs.jpg",
+            "id": "01a2978e-c096-77ca-b8b8-c00d972c1f53",
+            "url": "https://jlnjajtcnyqupfaqjerz.supabase.co/storage/v1/object/public/app-images/homepage/01a215f4-5c5c-7157-b60f-fd1096e2e6d3/property_exterior/1797839044378-mzfx64kj40.jpg",
             "sortOrder": 3,
             "description": "",
             "isSelected": true,
@@ -1472,8 +1489,8 @@
             "category": "property_exterior"
           },
           {
-            "id": "01a215f4-7f06-729b-ae61-7cedaf58d9df",
-            "url": "https://jlnjajtcnyqupfaqjerz.supabase.co/storage/v1/object/public/app-images/homepage/01a215f4-5c5c-7157-b60f-fd1096e2e6d3/property_exterior/1795664670485-y418p7150g.jpg",
+            "id": "01a2978e-c0b0-7f18-aa6a-75b5da7ed3cc",
+            "url": "https://jlnjajtcnyqupfaqjerz.supabase.co/storage/v1/object/public/app-images/homepage/01a215f4-5c5c-7157-b60f-fd1096e2e6d3/property_exterior/1797839044363-sa58q4yvr9.jpg",
             "sortOrder": 4,
             "description": "",
             "isSelected": true,
@@ -1481,8 +1498,8 @@
             "category": "property_exterior"
           },
           {
-            "id": "01a215f4-7f0d-7aee-b11e-b31c493fd912",
-            "url": "https://jlnjajtcnyqupfaqjerz.supabase.co/storage/v1/object/public/app-images/homepage/01a215f4-5c5c-7157-b60f-fd1096e2e6d3/property_exterior/1795664670556-6btrin9qt9.jpg",
+            "id": "01a2978e-c066-7d9f-9207-bf4ae6aa4ca3",
+            "url": "https://jlnjajtcnyqupfaqjerz.supabase.co/storage/v1/object/public/app-images/homepage/01a215f4-5c5c-7157-b60f-fd1096e2e6d3/property_exterior/1797839044373-nay76in3sv.jpg",
             "sortOrder": 5,
             "description": "",
             "isSelected": true,
@@ -1490,18 +1507,9 @@
             "category": "property_exterior"
           },
           {
-            "id": "01a215f4-7f0d-7ce9-b958-e4258d653d9f",
-            "url": "https://jlnjajtcnyqupfaqjerz.supabase.co/storage/v1/object/public/app-images/homepage/01a215f4-5c5c-7157-b60f-fd1096e2e6d3/property_exterior/1795664670877-mlfrb5pexl.jpg",
+            "id": "01a2978e-c0d3-769a-bc82-216287caee4f",
+            "url": "https://jlnjajtcnyqupfaqjerz.supabase.co/storage/v1/object/public/app-images/homepage/01a215f4-5c5c-7157-b60f-fd1096e2e6d3/property_exterior/1797839044379-qv3ks8ay69.jpg",
             "sortOrder": 6,
-            "description": "",
-            "isSelected": true,
-            "blockId": null,
-            "category": "property_exterior"
-          },
-          {
-            "id": "01a215f4-7f1d-7d37-a48b-6013652471dc",
-            "url": "https://jlnjajtcnyqupfaqjerz.supabase.co/storage/v1/object/public/app-images/homepage/01a215f4-5c5c-7157-b60f-fd1096e2e6d3/property_exterior/1795664670904-rbfiomrq89.jpg",
-            "sortOrder": 7,
             "description": "",
             "isSelected": true,
             "blockId": null,

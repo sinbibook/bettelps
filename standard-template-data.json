@@ -1,7 +1,7 @@
 {
   "metadata": {
-    "version": "1.9.0",
-    "generatedAt": "2026-12-21T08:33:59.177646224Z",
+    "version": "1.10.0",
+    "generatedAt": "2026-12-21T08:43:43.457342550Z",
     "templateType": "trip_d2",
     "propertyId": "e39d0a29-5743-42d9-8031-d75a75082d2b",
     "homepageId": "01a215f4-5c5c-7157-b60f-fd1096e2e6d3"
@@ -1028,7 +1028,7 @@
                 "description": ""
               },
               "closing": {
-                "title": "Bethel Pension",
+                "title": "BETHEL PENSION",
                 "images": [
                   {
                     "id": "01a29790-158d-755d-a47e-6213807739c6",
@@ -1123,24 +1123,24 @@
                 "title": "Bethel Pension",
                 "images": [
                   {
-                    "id": "01a297bc-6890-7de2-88ea-4b2235b617b4",
-                    "url": "https://jlnjajtcnyqupfaqjerz.supabase.co/storage/v1/object/public/app-images/homepage/01a215f4-5c5c-7157-b60f-fd1096e2e6d3/main_hero/1797842036556-hh0w5h91v9.jpg",
+                    "id": "01a297c5-5537-7964-b177-c42c46676be4",
+                    "url": "https://jlnjajtcnyqupfaqjerz.supabase.co/storage/v1/object/public/app-images/homepage/01a215f4-5c5c-7157-b60f-fd1096e2e6d3/main_hero/1797842621260-dac9nlui6l.jpg",
                     "sortOrder": 0,
                     "description": "",
                     "isSelected": true,
                     "blockId": null
                   },
                   {
-                    "id": "01a297bc-6892-7a3a-933f-0384df5d7ea3",
-                    "url": "https://jlnjajtcnyqupfaqjerz.supabase.co/storage/v1/object/public/app-images/homepage/01a215f4-5c5c-7157-b60f-fd1096e2e6d3/main_hero/1797842036556-9vdfvpz1ik.jpg",
+                    "id": "01a297c5-54a6-7860-9fae-90963226ba44",
+                    "url": "https://jlnjajtcnyqupfaqjerz.supabase.co/storage/v1/object/public/app-images/homepage/01a215f4-5c5c-7157-b60f-fd1096e2e6d3/main_hero/1797842621260-8qdcaxpqaf.jpg",
                     "sortOrder": 1,
                     "description": "",
                     "isSelected": true,
                     "blockId": null
                   },
                   {
-                    "id": "01a297bc-69da-7efe-93f1-b1e2e88c0a21",
-                    "url": "https://jlnjajtcnyqupfaqjerz.supabase.co/storage/v1/object/public/app-images/homepage/01a215f4-5c5c-7157-b60f-fd1096e2e6d3/main_hero/1797842036589-dnx4qi1ozq.jpg",
+                    "id": "01a297c5-54b2-7c8f-9da7-19cdb6a29f0b",
+                    "url": "https://jlnjajtcnyqupfaqjerz.supabase.co/storage/v1/object/public/app-images/homepage/01a215f4-5c5c-7157-b60f-fd1096e2e6d3/main_hero/1797842621263-5yefe6dbfl.jpg",
                     "sortOrder": 2,
                     "description": "",
                     "isSelected": true,
